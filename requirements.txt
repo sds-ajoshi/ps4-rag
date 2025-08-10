@@ -1,0 +1,16 @@
+qdrant-client==1.12.2
+opensearch-py==2.6.0
+sentence-transformers==3.2.1
+FlagEmbedding==1.2.11
+
+unstructured[all-docs]==0.15.11
+pypdfium2==4.30.0
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+langdetect==1.0.9
+
+tqdm==4.66.4
+pyyaml==6.0.2
+orjson==3.10.7
+pandas==2.2.3
+numpy==2.0.2
